@@ -1,0 +1,34 @@
+397 simulation runs on 3 worker processes ...
+  20/397 done (5 s)
+  40/397 done (15 s)
+  60/397 done (27 s)
+  80/397 done (50 s)
+  100/397 done (98 s)
+  120/397 done (135 s)
+  140/397 done (191 s)
+  160/397 done (221 s)
+  180/397 done (231 s)
+  200/397 done (252 s)
+  220/397 done (270 s)
+  240/397 done (299 s)
+  260/397 done (317 s)
+  280/397 done (330 s)
+  300/397 done (348 s)
+  320/397 done (362 s)
+  340/397 done (381 s)
+  360/397 done (398 s)
+  380/397 done (421 s)
+  397/397 done (433 s)
+finished in 434 s; results in C:\Users\farwa\Claude Max\Research Code - Farwa\simulator\results
+making figures ...
+  wrote figures/fig_cost_model.png
+  wrote figures/fig_load_sweep.png
+  wrote figures/fig_per_user.png
+  wrote figures/fig_queues.png
+  wrote figures/fig_memhog.png
+  wrote figures/fig_bursty.png
+  wrote figures/fig_ablation.png
+  wrote figures/fig_victim.png
+  wrote figures/fig_sensitivity.png
+  wrote figures/fig_chunked.png
+  wrote results/tables.md
